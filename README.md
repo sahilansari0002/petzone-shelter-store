@@ -1,48 +1,27 @@
-<a href="https://github.com/sahilansari0002/petzonenew"><img src="docs/readme-hero.svg" width="100%" alt="PetZone New — A newer build of the PetZone pet adoption platform, with Supabase."></a>
+<a name="overview"></a>
+<img src="docs/readme-hero.svg" width="100%" alt="Pet Zone · Shelter and store · React · TypeScript · Supabase">
 
-<p align="center">
-  <a href="#about">About</a> &nbsp; ✦ &nbsp;
-  <a href="#inside">Inside the project</a> &nbsp; ✦ &nbsp;
-  <a href="#setup">Local setup</a> &nbsp; ✦ &nbsp;
-  <a href="https://www.linkedin.com/in/sahilansari0002/">LinkedIn ↗</a>
-</p>
+<p align="center"><a href="https://sahil-ali-java-portfolio.compassionatehorn32.chatgpt.site"><strong>Portfolio ↗</strong></a> &nbsp; ✦ &nbsp; <a href="https://www.linkedin.com/in/sahilansari0002/"><strong>LinkedIn ↗</strong></a></p>
 
-<a name="about"></a>
+**Pet Zone** · This edition combines pet listings, adoption forms and shopping features with shelter administration.
 
-## 01. About
+| Explore | What to look for |
+| :--- | :--- |
+| [`App.tsx`](src/App.tsx) | Compare the visitor and admin routes. |
+| [`AdoptionPage.tsx`](src/pages/AdoptionPage.tsx) | Inspect the adoption form. |
+| [`supabase.ts`](src/lib/supabase.ts) | Check the Supabase client setup. |
 
-**PetZone New** — A newer build of the PetZone pet adoption platform, with Supabase.
+## Run locally
 
-Built and maintained by [Sahil Ali](https://github.com/sahilansari0002), Full Stack Java Developer (Java · Spring Boot · React.js · PostgreSQL), open to work in India, the UAE and remote.
-
-<a name="inside"></a>
-
-## 02. Inside the project
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Vite-0b100e?style=for-the-badge&logoColor=c6f24e" alt="Vite"> <img src="https://img.shields.io/badge/React-0b100e?style=for-the-badge&logoColor=c6f24e" alt="React"> <img src="https://img.shields.io/badge/TypeScript-0b100e?style=for-the-badge&logoColor=c6f24e" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-0b100e?style=for-the-badge&logoColor=c6f24e" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Supabase-0b100e?style=for-the-badge&logoColor=c6f24e" alt="Supabase">
-</p>
-
-- **Repository:** [petzonenew](https://github.com/sahilansari0002/petzonenew)
-- **Tech stack:** Vite, React, TypeScript, Tailwind CSS, Supabase
-- **Live site:** not published from this repository
-
-<a name="setup"></a>
-
-## 03. Run locally
+Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` for your own Supabase project in a local environment file. Use a browser-safe key. The tables and access policies must also exist in that project.
 
 ```sh
 git clone https://github.com/sahilansari0002/petzonenew.git
 cd petzonenew
-npm install
+npm ci
 npm run dev
 ```
 
+Open the local URL printed by the development server. Use `npm run build` for a production build.
 
-<a href="https://www.linkedin.com/in/sahilansari0002/"><img src="docs/readme-connect.svg" width="100%" alt="Let's connect on LinkedIn"></a>
-
-<p align="center">
-  <a href="https://github.com/sahilansari0002">Sahil Ali on GitHub</a> &nbsp; ✦ &nbsp;
-  <a href="https://sahilportfolios.netlify.app/">Portfolio</a> &nbsp; ✦ &nbsp;
-  <a href="#about">Back to top ↑</a>
-</p>
+<a href="https://www.linkedin.com/in/sahilansari0002/"><img src="docs/readme-connect.svg" width="100%" alt="Connect with Sahil Ali on LinkedIn"></a>
